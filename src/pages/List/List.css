@@ -1,0 +1,119 @@
+.list {
+    padding: 3rem;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(252, 128, 25, 0.1);
+    margin: 2rem auto;
+    max-width: 1200px;
+    animation: fadeIn 0.6s ease-out;
+    border: 1px solid #ffe0cc;
+}
+
+.list h2 {
+    color: #fc8019;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-weight: 700;
+    position: relative;
+}
+
+.list h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(135deg, #fc8019 0%, #e86c0c 100%);
+    border-radius: 2px;
+}
+
+.list-table {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 15px;
+    margin-top: 2rem;
+}
+
+.list-table table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+.list-table thead {
+    background: linear-gradient(135deg, #fc8019 0%, #e86c0c 100%);
+}
+
+.list-table th {
+    padding: 1.5rem;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.list-table tbody tr {
+    background: #fffaf5;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid #ffe0cc;
+}
+
+.list-table tbody tr:hover {
+    background: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(252, 128, 25, 0.15);
+    border: 2px solid #ffe0cc;
+    border-radius: 10px;
+}
+
+.list-table td {
+    padding: 1.5rem;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.list-table td:nth-child(1) {
+    text-align: center;
+    width: 100px;
+}
+
+.list-table td:nth-child(2) { font-weight: 600; font-size: 1.1rem; color: #2d3748; }
+.list-table td:nth-child(3) { color: #718096; max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.list-table td:nth-child(4) { font-weight: 600; color: #2d3748; } /* price */
+.list-table td:nth-child(5) { font-weight: 500; color: #4a5568; } /* category */
+
+.list-table img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.list-table tr:hover img {
+    transform: scale(1.1);
+}
+
+.remove-btn {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(255, 107, 107, 0.5);
+}
